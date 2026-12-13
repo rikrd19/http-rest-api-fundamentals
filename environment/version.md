@@ -5,7 +5,8 @@
 | Property | Value |
 |---|---|
 | Architecture | ARM64 (Apple Silicon) |
-| Operating System | macOS (version pending verification) |
+| Operating System | macOS 27.2.1 |
+| Build version | 26B131 |
 | Default Shell | Zsh |
 | Shell Path | `/opt/homebrew/bin/zsh` |
 | Verification Date | 2026-12-13 |
@@ -95,6 +96,6 @@ Minimum supported versions and laboratory-specific requirements must be document
 
 ---
 
-**Document:** Environment & Toolchain Versions  
-**Project:** HTTP & REST API Fundamentals  
+**Document:** Environment & Toolchain Versions
+**Project:** HTTP & REST API Fundamentals
 **Status:** Initial environment verification
